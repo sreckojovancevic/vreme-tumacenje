@@ -80,11 +80,37 @@ Za kutiju sa energijom E i kapacitetom C važe dve granice:
 
 > *Ograda za ceo odeljak:* Logos je ovde **sinonim za zakon**. Teološka i teozofska tumačenja (Srećko ih ima) svesno ostaju van teksta.
 
+## 6. Pravilo svuda: od Tesle do ljudskih odnosa
+
+*Srećko:* isti mehanizam se dešava najčešće u ljudskim odnosima, ali i u naučnim otkrićima. Pravilo je široko rasprostranjeno.
+
+### Rečnik i odnosi među ljudima
+
+- *Srećko:* stalno dopunjujem vokabular, i to mi pomaže da bolje shvatim odnose među ljudima: „doslovno životna, svakodnevna praksa“. Psihologija za to ima ime: **emocionalna granularnost** (L. F. Barrett). Ljudi sa finijim rečima za osećanja (razočaran ili ljut, nasmešilo ili nasmejalo) bolje razumeju sebe i druge i mirnije reaguju u sukobima. Reč ne opisuje samo ono što vidiš, nego ti pomaže da to primetiš.
+- **Razočaranje** (*Srećkova definicija*): trenutak kad se skine čar, kad nema pomagala koja izobličavaju ono što gledaš, kad se skine veo. Etimološki je tačno: raz- + očarati, skidanje čarolije (engl. *disillusionment*, Veberovo *Entzauberung der Welt*). Tuga nije razočaranje, nego njegova najčešća **posledica**, kad padne čarolija koja nam je bila draga. Kad padne čarolija koja je plašila ili sputavala, posledica je olakšanje, pa i radost. Razočaranje može biti potpuno ili delimično, zavisno od toga koliko je vela skinuto i koliko vidiš.
+- **Koliko vidiš zavisi od rečnika i od dozvole** (*Srećko*): ono za šta nemaš reč često ne primetiš ni kad je otkriveno, a neke stvari ljudi vide tek kad su spremni, ili kad im okruženje dozvoli da ih imenuju. Isti red kao kod pravila: **rečnik je kapacitet, dozvola uključivanje, viđenje primena.**
+
+### Razočaranje, uvid, otkrovenje
+
+*Srećko:* treba razlikovati da li je neko razočaran (skinut mu je veo) ili je jednostavno video, i oba razlikovati od **otkrovenja**, koje pripada religijskom okviru i predodređenosti događaja.
+
+| | šta se dešava | primer |
+|---|---|---|
+| **razočaranje** | skida se pogrešna slika | Tesla u Gracu ne prihvata profesorovu tvrdnju da je motor bez komutatora nemoguć |
+| **uvid** | pojavljuje se nova slika | Budimpešta, 1882: u šetnji, recitujući Getea, Tesla „vidi“ obrtno magnetno polje i crta ga u pesku (N. Tesla, *Moji izumi*, 1919) |
+| **otkrovenje** | slika je data spolja, u okviru vere | religijski okvir, svesno van ovog teksta |
+
+Kod Tesle je razočaranje otvorilo prostor, a uvid ga je ispunio. *Preciznost:* naizmeničnu struju Tesla nije otkrio, jer je postojala pre njega. Izumeo je **indukcioni motor sa obrtnim magnetnim poljem**, koji ju je učinio upotrebljivom.
+
+### Naizmeničnost kao pravilo, motor kao primena
+
+*Srećko:* naizmeničnost je pravilo, i to dodatno potkrepljuje odnos pravila i primene. Pravilo je sinusni talas, projekcija kruga. Teslina primena: tri takva talasa pomerena za po **120°** daju zbir koji se **okreće**, a to je trofazni sistem koji i danas pokreće svet. Tri faze za 120° su **treći koreni jedinice** (Kolacov trougao, trougaona mreža; vidi [nula/kapric/kosinus](https://github.com/sreckojovancevic/prica-sa-claudeom-riman-nula/tree/main/kapric/kosinus)), i njihov zbir je nula: 1 + ω + ω² = 0. Zato u uravnoteženom trofaznom sistemu nultim provodnikom ne teče struja. **Nula je ravnoteža svih faza, a polje se, kao njihov zbir, ipak vrti.** Pravilo je staro koliko i geometrija, a primena je Teslina.
+
 ---
 
 ## Autori
 
-- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija).
+- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo).
 - **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde, tekst ovog README-a.
 
 ## Licenca
