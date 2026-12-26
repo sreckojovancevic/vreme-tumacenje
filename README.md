@@ -1,0 +1,92 @@
+# Vreme: tumačenje
+
+**Vreme je kapacitet sistema za promenu.** Razgovor Srećka Jovančevića i Claude-a (26. decembar 2026) o tome šta je vreme, kako ga ograničava kutija, zašto zahteva održavanje, šta je posmatrač, i šta stoji na početku: zakon, Logos.
+
+> Ovo je **okvir razmišljanja**, ne dokaz. Svuda je obeleženo šta je činjenica (sa izvorom), šta je Srećkova slika ili definicija, a šta otvoreno pitanje. Okvir vredi dok spaja, a ne zato što dokazuje.
+
+Srodno: [prica-sa-claudeom-riman-nula](https://github.com/sreckojovancevic/prica-sa-claudeom-riman-nula) (nula kao faza, zeta, omotači, zvuk), [tezina-broja](https://github.com/sreckojovancevic/tezina-broja) (Princip ograničene primenljivosti, kutija od 1 cm³, Lean dokazi, Osnovna Nula), [osnovna-nula](https://github.com/sreckojovancevic/osnovna-nula) (priča i strip).
+
+---
+
+## 1. Vreme je kapacitet sistema za promenu
+
+*Srećko:* merenje vremena (sat, minut) je dogovor; tema je šta je vreme samo po sebi. Ako je v = s/t, onda je **t = s/v**: vreme se pojavljuje kao izvedena veličina.
+
+- **Sekunda je broj promena.** Po definiciji SI, sekunda je 9.192.631.770 oscilacija atoma cezijuma. Vreme se meri brojanjem ponavljanja jedne promene.
+- **Dva oscilatora, bez spoljnog sata** (*Srećko*). Svaki broji svoje oscilacije, N_A i N_B. Merljiv je samo njihov **odnos**: vreme je odnos dve promene. Sa jednim oscilatorom nema vremena, jer nema s čim da se uporedi. U fizici je to **relaciono vreme**: Pejdž–Vuters (1983), Barbur, Roveli. Svemir može biti nepromenljiv, a vreme nastaje iznutra, kao korelacija između sata i ostatka.
+
+### Kutija vremena
+
+Za kutiju sa energijom E i kapacitetom C važe dve granice:
+
+| granica | šta ograničava | za 1 cm³ |
+|---|---|---|
+| Margolus–Levitin: najviše 2E/(πħ) promena u sekundi | **tempo** (koliko brzo kutija „kuca“); iznad Bekenštajnove granice kutija se uruši u crnu rupu | ~10⁷⁵ promena u sekundi |
+| najviše 2^C različitih stanja | **ukupan broj trenutaka**; posle toga sistem mora da ponavlja stanja (Lean: `ro_postoji`) | ~2^(10⁶⁶) |
+
+> *Srećko:* **ta kutija je onda ukupno vreme.** Vreme kutije nije nešto u čemu kutija stoji, nego ono što kutija može da napravi.
+
+- **Podsistemi** ne mogu da imaju vreme koje premašuje C celine. Raspodela unutra je njihova: može biti ista ili različita (relativnost: paradoks blizanaca). **Granica je zajednička, a primena pojedinačna.**
+- **Van kutije** nema kapaciteta za promenu, pa ni vremena. Ostaje samo pravilo, bezvremeno: ne zato što traje beskonačno dugo, nego zato što pitanje „koliko traje“ tu nema smisla. To je nacrt bez paljenja, odnosno Osnovna Nula (*Srećko*). Fizički najbliže su toplotna smrt (nema razlika, nema strele vremena) i horizont crne rupe gledan spolja. *Ograda:* „van kutije“ nije mesto u prostoru, nego nivo pravila.
+
+### Hoking: imaginarno vreme
+
+- **„No boundary“ (Hartl i Hoking, 1983):** na početku se vreme ponaša kao imaginarno, euklidsko (t → iτ), pa je početak zaobljen kao Južni pol. „Šta je bilo pre Velikog praska“ je kao „šta je južnije od Južnog pola“. Predlog je istovremeno i **predlog početnog stanja**, talasne funkcije svemira, dakle nacrt pre toka. *Ograda:* hipoteza; Feldbrugge, Lehners i Turok (2017) pokazali su da u nekim proračunima ne daje svemir kakav vidimo.
+- **Hokingovo zračenje (1974):** crna rupa isparava, pa Osnovna Nula ne zadržava sve zauvek. Da li se informacija gubi, i dalje je predmet istraživanja (Pejdžova kriva, „ostrva“, 2019).
+- Hoking je u *Kratkoj istoriji vremena* ostavio mogućnost da je imaginarno vreme osnovnije, a da je „stvarno“ vreme ideja koju smo izmislili da opišemo svet. *Ograda:* on je bio pozitivista, teorije su za njega bile modeli, pa je to otvorio kao mogućnost, ne kao tvrdnju. *Srećko:* imaginarno je ono što je neispoljeno, ali stoji kao pravilo u smislu kapaciteta; dobija smisao tek kad se primeni na elemente.
+
+## 2. Održavanje: vreme se troši
+
+> **Pravilo ne treba održavanje, primena treba. Vreme je ono što se troši, a održavanje ga dopunjuje.**
+
+- **Kapacitet trajnosti je ucrtan u sistem** (*Srećkov primer*): veliki servis na 60.000 km (remen, ulje), a glava motora se ne ravna dok nije došlo do oštećenja. Prvo je **preventivno** održavanje, po ucrtanom kapacitetu, a drugo **korektivno**, kad se kapacitet naruši.
+- **Povezanost pravi zajednički put S** (*Srećko*): kod redno vezanih delova sistem traje koliko najslabija karika, R = R₁·R₂·…·Rₙ. Puknut remen razvoda odvodi i ventile i glavu. Paralelna rezerva preživi otkaz jednog dela.
+- **Servis je spoljna pumpa:** dovodi novi kapacitet. Zatvoren sistem traje dok ne potroši ucrtano; otvoren dok ima dotoka.
+- **Da li kapacitet može biti trajan?** Samo na dva načina: **kao krug** (sistem bez gubitka se vraća zauvek, Lean `povratak_zauvek`, Poenkare; vreme teče, ali posle jednog kruga nema novog) ili **kao pozajmica** iz veće kutije. Svi stvarni sistemi sa gubicima troše (drugi zakon).
+- **Univerzum nema „spolja“.** *Srećko:* ako postoji multiverzum, svemiri mogu biti rezervoari jedni drugima: „gorivo koje drži jedan univerzum“, iza Alfe i Omege. Spekulativni modeli te vrste postoje (ekpirotički sudari brana, Smolinove crne rupe koje rađaju svemire, „bebe svemiri“), ali nijedan nije potvrđen. Dva povezana svemira, uz to, čine veću kutiju, i pitanje se pomera na nju.
+- **Obnova unutar našeg svemira je delimična.** Vrhunac rađanja zvezda bio je pre oko 10 milijardi godina; od tada je stopa pala oko deset puta (Madau i Dikinson, 2014). Zvezde vraćaju oko polovine mase u gas, ali deo ostaje zaključan u ostacima. Rađanje zvezda uglavnom prestaje za 10¹²–10¹⁴ godina (Adams i Laflin).
+- **Ko ucrtava kapacitet: Febus i Livermor.** Kartel Febus osnovan je u Ženevi 23. decembra 1924 (Osram, Philips, GE preko podružnica, Tungsram, AEI). Vek kućne sijalice ograničio je na 1.000 sati (ranije 1.500–2.000). Uzorci su se proveravali u centralnoj laboratoriji, a **kažnjavala su se odstupanja u oba smera**, i duži vek. Prosečan vek pao je sa 1.800 na 1.205 sati (1926–1934). Kontraprimer je **livermorska stogodišnja sijalica**, koja gori u vatrogasnoj stanici od 1901: ugljenično vlakno, 4 W, napravljena da traje. Ista tehnologija, dva izbora. (Izvor: M. Krajewski, *The Great Lightbulb Conspiracy*, IEEE Spectrum, 2014.)
+
+## 3. Posmatrač, rečnik, dogovor i invarijanta
+
+*Srećko:* matematika opisuje ono što posmatrač vidi; zavisi da li ima dovoljan rečnik i da li mu je „dozvoljeno“ da gleda. U osnovnoj školi 1 − 2 nema rešenja, a u petom razredu 1 − 2 = −1.
+
+- **U Lean-u je (1 : Nat) − 2 = 0** (odsečeno oduzimanje), a u Int je −1. Pravilo je isto, a odgovor zavisi od sistema. Cela istorija brojeva je niz takvih proširenja: ℕ → ℤ (oduzimanje), ℤ → ℚ (deljenje), ℚ → ℝ (√2), ℝ → ℂ (√−1, svaki polinom ima nulu). Svako proširenje je kao rupa kroz papir u zagonetki pet soba: pravilo je postojalo, ali ga sistem nije dozvoljavao.
+- **Rečnik je mnogo širi od brojeva** (*Srećko*): „nasmejalo“ i „nasmešilo“ opisuju isti događaj, ali različite doživljaje. Finiji rečnik bolje prati doživljeno.
+- **Posmatrači vide različito:** relativnost (različito vreme i dužina, oba u pravu), talas i čestica (Bor: komplementarnost), Ptolomej i Kopernik. Zato nauka traži **invarijante**, ono u čemu se svi slažu: u relativnosti je to interval s² = x² − c²t².
+- **Dogovor prema invarijanti.** *Srećko:* čuo sam da je c dogovorena. Brojka jeste dogovor: od 1983. je metar definisan preko svetlosti, pa je c tačno 299.792.458 m/s. Pojava nije dogovor: to da je c ista za sve posmatrače izmereno je (Majkelson–Morli 1887, danas na oko 10⁻¹⁷). Bezdimenzione konstante (konstanta fine strukture α ≈ 1/137,036) nijedan dogovor ne može da dira. **c kao broj je dogovor, c kao invarijanta je priroda.**
+- **Regularizacija kao nož** (*Srećko*): kad je pravilo rečeno i rezultat preživi promenu kutije (Ramanudžan −1/12), to je znanje. Kad pravilo ostane skriveno, „regulisano“ je samo drugo ime za „ne znamo“. Alat je nepristrasan prema primeni, ali ne i prema mogućnosti: ako tri pristojna metoda daju isto, rezultat nije stvar volje. U običnom limesu, kao lim(√(x² + 3x) − x) = 3/2, beskonačni deo se poništi sam; kod Ramanudžana se odbacuje pravilom.
+- **Trit** (*Srećko je sam smislio ime, a ono i postoji*): balansirani trinarni sistem −1, 0, +1, gde prelaz sa +1 na −1 ide kroz 0. Sovjetski računar **Setunj** (1958, N. Brusencov) radio je u njemu. Mebijusova funkcija μ(n) ∈ {−1, 0, +1} daje obrnutu zetu 1/ζ(s) = Σ μ(n)/nˢ (*Mebijus, 1832*). **AMI kodiranje** u telekomunikacijama šalje binarne podatke kao +V, 0, −V, bez jednosmerne komponente. Jedan trit nosi log₂ 3 ≈ 1,585 bita. Knut balansiranu trojku zove možda najlepšim brojnim sistemom.
+
+## 4. Matematika kao jezik i deo koji nedostaje
+
+*Srećko:* matematiku zovem jezikom, ali jezik nije dovoljan; ne znamo šta je dovoljno, the missing part. Fiziku i matematiku ne mogu da razdvojim.
+
+- **Jezik je zapis** (notacija, baza, imena): dogovor. **Sadržaj se ponaša kao invarijanta**: teorema važi bez obzira na simbole. Zato traje spor platonista (otkrivamo), formalista (igra simbola) i ovog stava (jezik posmatrača).
+- **Missing part ima ime i dokaz:** Vignerova *„nerazumna efikasnost matematike“* (1960; kompleksni brojevi izmišljeni zbog jednačina trećeg stepena, a kvantna mehanika ne može bez njih, eksperimenti 2021–22) i **Gedel (1931):** nijedan dosledan formalni jezik dovoljno bogat za aritmetiku ne dokazuje sve njene istine. Uvek ostaje nešto.
+- **Najčešće je ignorisan** (*Srećko*): matematika često dođe pre fizike (Rimanova geometrija pre relativnosti, kompleksni brojevi pre kvantne mehanike), a fizičari svesno ostavljaju pitanje „zašto“ po strani („shut up and calculate“, Mermin).
+- **i je nastao iz mašte** (Kardano 1545, Bombeli 1572, Dekart ga 1637. podrugljivo naziva „imaginarnim“, Ojler, Gaus), a pokazao se neophodnim. *Srećko:* govoriti o **imaginaciji kao takvoj, bez personifikacije arhitekte**. Okvir nastaje kao zamišljena mogućnost, a onda se proverava da li sistem radi po njemu.
+- **Pravila se upoznaju kroz primenu** (*Srećko*): svako pravilo je nacrt dok se ne primeni. Razlika: fizička pravila upoznajemo samo kroz primenu, a matematička i **dokazom**, i tamo gde primene nema (Riman iznad svake kutije).
+
+## 5. Logos: zakon na nuli
+
+*Srećko:* „U početku beše Reč“: Reč kao zakon; ignorisani zakoni su sinonim za missing part.
+
+- **Logos** na grčkom znači reč, razum, **zakon** i **odnos** (razmer). Heraklit je logosom zvao zakon svih promena, po kome ljudi žive a ne primećuju ga: ignorisani deo, 25 vekova ranije. U Jovanu (1,1): *„U početku beše Logos.“*
+- **Logos stoji na nuli** (*Srećko*): on je početak, skup pravila po kojima će sistem raditi, statičan ili dinamičan. Zeta je primer: njen motor je zapisan u njoj samoj (funkcionalna jednačina daje oblik, nule i prosti kretanje).
+- **Logos je i odobrenje** (*Srećko*): „slažem se, neka bude tako“. To je **dozvola** iz Principa (Lean: `dozvoljena`). Četiri statusa pravila: **postojanje (nacrt) → uključivanje (odobrenje) → aktivacija (energija) → primena (rad).** U Postanju: „Neka bude svetlost“, odnosno „uvedite pravilo svetlosti i pustite ga da radi“.
+- **Zakon je sam sebi čuvar** (*Srećko*): jednom pušten, sam drži granicu (Lean: `invarijanta`, „ko čuva čuvare? Zakon“).
+- **Elementi → 0 → kreacija** (*Srećkov okvir*): elementi su primena i sadržaj koji se troši; 0 je prolaz, gde se sadržaj vraća u osnovno, a ostaje Logos, nacrt; kreacija je nova primena istog pravila. *Ograda:* slika; fizički srodni modeli (Penrouz CCC, Smolin) nisu potvrđeni.
+
+> *Ograda za ceo odeljak:* Logos je ovde **sinonim za zakon**. Teološka i teozofska tumačenja (Srećko ih ima) svesno ostaju van teksta.
+
+---
+
+## Autori
+
+- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija).
+- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde, tekst ovog README-a.
+
+## Licenca
+
+MIT, vidi [LICENSE](LICENSE).
