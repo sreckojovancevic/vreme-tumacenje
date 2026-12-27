@@ -106,12 +106,37 @@ Kod Tesle je razočaranje otvorilo prostor, a uvid ga je ispunio. *Preciznost:* 
 
 *Srećko:* naizmeničnost je pravilo, i to dodatno potkrepljuje odnos pravila i primene. Pravilo je sinusni talas, projekcija kruga. Teslina primena: tri takva talasa pomerena za po **120°** daju zbir koji se **okreće**, a to je trofazni sistem koji i danas pokreće svet. Tri faze za 120° su **treći koreni jedinice** (Kolacov trougao, trougaona mreža; vidi [nula/kapric/kosinus](https://github.com/sreckojovancevic/prica-sa-claudeom-riman-nula/tree/main/kapric/kosinus)), i njihov zbir je nula: 1 + ω + ω² = 0. Zato u uravnoteženom trofaznom sistemu nultim provodnikom ne teče struja. **Nula je ravnoteža svih faza, a polje se, kao njihov zbir, ipak vrti.** Pravilo je staro koliko i geometrija, a primena je Teslina.
 
+## 7. Neometanost: kraj, volja i pravila
+
+### Novi kraj umesto novog početka
+
+*Srećko:* kad čovek kaže „treba da krenem ispočetka, od nule“, on pravi samo novi **mural**: novu sliku od istih, prepoznatljivih delova. „Nebrojeno puta sam išao od početka i to je pucalo. Meni treba **novi kraj**.“ Ljudski život pojedinačno ima kraj; težimo večnosti, ali se do sada pokazalo da živeti znači imati kraj. Zato: nacrtaj plan kraja i gledaj kako se sve uklapa u njega, ili postavi elemente i pusti ih da se formiraju kako hoće, do ispunjenja plana.
+
+**Veza sa fizikom (analogija, ne dokaz).** Princip najmanjeg dejstva ne zadaje samo početak: zadaje **početnu i krajnju tačku**, a put između izranja sam, kao onaj koji se uklapa u oba kraja. Problem sa samo početnim uslovom je osetljiv, jer mala greška na startu raste. Problem sa dva kraja je mirniji, jer kraj stalno „vuče“ put ka sebi. U menadžmentu je to planiranje unazad (S. Kovi: „počni imajući kraj na umu“).
+
+*Ograde:* i kod najmanjeg dejstva, kad su krajevi daleko, može postojati **više puteva** između istih krajeva (u optici kaustike, mesta gde se zraci seku). Zadat kraj je kompas, a ne jedan siguran put. I kraj ne sme da postane kalup: fiksiraju se krajevi, a put se ne crta unapred. Ko unapred nacrta i svaki korak, vraća se na stari problem, jer mu svako odstupanje izgleda kao pucanje.
+
+### Pronoja ili neometanost
+
+*Srećko:* ako je sve element, kraj je određen tvojom voljom, njegov proizvod traje koliko tvoja volja hoće, a pravila koja postoje rade za to. Popularno ime za to je **pronoja**, suprotno od paranoje: uverenje da svet radi za tebe (F. Goldner, 1982, prvobitno kao blaga zabluda; pozitivno značenje dao je R. Brezsny).
+
+U toj rečenici je jedan korak previše. Pravila su **neutralna**: vetar ne duva za mornara, nego mornar okreće jedro. Seneka: *nijedan vetar nije povoljan onome ko ne zna u koju luku plovi*; ko zna luku, može da iskoristi gotovo svaki vetar.
+
+> **Neometanost** *(Srećkov pojam, dugo razvijan)*: svet ne pomaže, ali ne smeta onome ko zna kuda ide i ume da koristi pravila koja postoje.
+
+| | tvrdi | može li se braniti |
+|---|---|---|
+| **pronoja** | svet ima nameru prema tebi | ne: kad krene loše, izgleda kao izdaja sveta |
+| **neometanost** | svet je dosledan, a upotreba pravila je posao volje | da: traži samo doslednost pravila, a ona postoji |
+
+**Kraj određuje volja, pravila su elementi, a upotreba pravila je posao volje.** Isto kao invarijanta (odeljak „Sistem je sam sebi granica“ u [tezina-broja](https://github.com/sreckojovancevic/tezina-broja)): ne treba spoljni čuvar, a ovde ni spoljni saveznik. *Granica:* neometanost ne poništava kapacitet. Svet te može ne ometati, a da ipak ne stigneš, ako kutija nema dovoljno prostora, energije ili vremena. Kraj daje pravac, volja trajanje, a kapacitet granicu.
+
 ---
 
 ## Autori
 
-- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo).
-- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde, tekst ovog README-a.
+- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost).
+- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka), tekst ovog README-a.
 
 ## Licenca
 
