@@ -131,12 +131,31 @@ U toj rečenici je jedan korak previše. Pravila su **neutralna**: vetar ne duva
 
 **Kraj određuje volja, pravila su elementi, a upotreba pravila je posao volje.** Isto kao invarijanta (odeljak „Sistem je sam sebi granica“ u [tezina-broja](https://github.com/sreckojovancevic/tezina-broja)): ne treba spoljni čuvar, a ovde ni spoljni saveznik. *Granica:* neometanost ne poništava kapacitet. Svet te može ne ometati, a da ipak ne stigneš, ako kutija nema dovoljno prostora, energije ili vremena. Kraj daje pravac, volja trajanje, a kapacitet granicu.
 
+## 8. Opruga: pravilo u metalu
+
+*Iz razgovora sa Copilotom (27. dec 2026): opruga je uvedena kao kontraprimer, a Srećko je na istom primeru pokazao da se uklapa.*
+
+*Srećko:* opruga postoji kao nacrt, može da postoji i kao objekat, ali svrha opruge je da amortizuje. Ako niko ne koristi njen rad, rad je 0 i njena svrha nije iskorišćena: to je **neprimenjeno pravilo**. Pravilo može da bude formalizovano u objekat, i to je pokaz da pravilo može imati fizičku formu, a da ne bude primenjeno. Nije samo imaginacija, arhitektin crtež ili nacrt: **simetrično je**, isti odnos pravila i primene vidi se i na papiru i u metalu.
+
+| nivo | opruga | u rečniku principa |
+|---|---|---|
+| apstraktni nacrt | crtež, proračun | pravilo kao opis |
+| fizički nacrt | opruga na polici | pravilo dobilo formu, funkcija nije aktivirana |
+| primena | opruga u amortizeru, pod opterećenjem | pravilo radi |
+
+**Dva sloja pravila** *(Copilotova primedba, zadržana jer jača argument)*. Fizički zakon (Huk, F = −kx) radi i dok opruga stoji na polici, samo je tamo x = 0, pa je F = 0: zakon nije neprimenjen, nego primenjen na nulu. Neprimenjeno je **pravilo konstruktora**, svrha amortizacije, a opruga je njegova formalizovana forma koja čeka. Srećkova simetrija važi za taj drugi sloj, pa prigovor „zakon važi i na polici“ ne obara primer, nego ga razdvaja.
+
+**Sabijena opruga na polici** je još jasniji slučaj: energija je uskladištena, a rad je i dalje nula. To je čist **kapacitet za promenu** (odeljak 1): nesabijena opruga je forma bez kapaciteta, sabijena je forma sa kapacitetom, a amortizer u radu je primena.
+
+*Otvoreno:* da li odsustvo funkcionalne primene znači i odsustvo vremena samog sistema je dodatni korak, koji ne sledi automatski iz opruge (Copilotovo pitanje; po odeljku 1, sistem koji nema promene troši kapacitet samo kroz starenje i održavanje).
+
 ---
 
 ## Autori
 
-- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost).
-- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka), tekst ovog README-a.
+- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost, opruga kao pravilo u metalu i simetrija nacrta i forme).
+- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka, dva sloja pravila kod opruge), tekst ovog README-a.
+- **Microsoft Copilot**: opruga kao kontraprimer i primedba da Hukov zakon važi i na polici (razgovor sa Srećkom, 27. dec 2026).
 
 ## Licenca
 
