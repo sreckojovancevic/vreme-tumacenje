@@ -151,10 +151,72 @@ U toj rečenici je jedan korak previše. Pravila su **neutralna**: vetar ne duva
 
 ---
 
+## 9. Reč, bitovi, dekoder i nosač
+
+*Razgovor 30. dec 2026; pitanja i okvir Srećkovi, primeri i ograde Claude-ovi; [`primeri/binarni_sinonimi.py`](primeri/binarni_sinonimi.py).*
+
+### Invarijanta koja ne zavisi od rečnika
+
+„Pet“, „five“, 5, V i 101 (binarno) su različite reči za istu količinu: reči su konvencija, količina je invarijanta. Najveći primer u matematici je **Lenglendsov program**, rečnik između aritmetike i talasa, sa **L-funkcijom** kao invarijantom; Andre Vejl ga je 1940. nazvao kamenom iz Rozete. Primer broj po broj, za jednačinu y² + y = x³ − x², je u nula repou ([`kapric/senka/`](https://github.com/sreckojovancevic/prica-sa-claudeom-riman-nula/tree/main/kapric/senka)).
+
+### Reč može da postoji bez značenja, a sa planom
+
+*Srećko:* reč može da postoji iako nema značenje, a može biti stvorena sa svrhom, čak i kao provokacija koja okida smeh. Primer: naslov kultne predstave **„Rastibuđilizovane klejbezable“** (Teatar Levo, Milan D. Vukotić, premijera 1976, preko 1500 izvođenja). Reč nema rečnički smisao, ali:
+- ima **funkcionalno** značenje (šta radi kod slušaoca: smeh, pažnja), iako nema **referencijalno** (na šta pokazuje). Slično: Kerolov „Džabervoki“ (1871), efekat buba/kiki;
+- ima **plan u obliku**: nastavak *-izovane* je isti kao u „civilizovane“, „birokratizovane“, pa reč zvuči kao zvaničan jezik, a ne znači ništa. Smeh nastaje iz razmaka između ozbiljnog oblika i praznog sadržaja. Za programera: potpis funkcije bez tela.
+
+*Srećko:* reč, dakle, može biti **kodirana**, može imati plan, isto kao opruga na polici (odeljak 8): forma koja čeka primenu.
+
+### Bitovi nemaju značenje, dekoder ga daje
+
+Istih 240 bita reči „rastibudjilizovane klejbezable“, pročitanih različitim dekoderima („binarni sinonimi“):
+
+| dekoder | ista reč postaje |
+|---|---|
+| ASCII | rastibudjilizovane klejbezable |
+| KOI8-R (+1 bit) | РАСТИБУДЙИЛИЗОЖАНЕ КЛЕЙБЕЗАБЛЕ (KOI8 je 1974. namerno projektovan tako) |
+| Base64 | cmFzdGlidWRqaWxpem92YW5lIGtsZWpiZXphYmxl |
+| DNK, 2 bita po bazi | CTAGCGACCTATCTC… (počinje sa TAG, stop-kodonom; slučajnost) |
+| jednokratna šifra, uz ključ | „nula je pocetak, nula je kraj!“ (radi za **svaku** rečenicu iste dužine) |
+| akord, bajt mod 12 | **d-mol** (D–F–A) |
+| Bahov metod (nemački nazivi nota) | A E♭ B♭ D A E E B♭ E A B♭ E (frigijska boja oko A) |
+
+Sa slobodnim dekoderom svaki niz bitova znači bilo šta; sa dogovorenim dekoderom značenje je određeno, a smislen slučajan „sinonim“ je redak. **Bitovi su forma, dekoder je vocabulary, značenje nastaje kad se sretnu.** Iz samih bitova ipak se vidi struktura ključa (svaki 8. bit je 0, pa su to ASCII znakovi; jedna nula u drugom bitu je razmak, pa su to dve reči). Ključ može biti sakriven (RSA) ili **samootkrivan**: poruka iz Aresiba (1974) imala je 1679 = 23 × 73 bita, proizvod dva prosta, pa postoji samo jedan pravougaonik u koji se slaže u sliku.
+
+**AI radi isto:** tekst se seče na tokene iz fiksnog vocabularyja modela, tokeni postaju vektori bez značenja, a značenje nastaje iz upotrebe („reč poznaješ po društvu u kom se kreće“, Firt 1957). Izmišljenu reč model delom razume preko poznatih delova (*-izovane*), kao publika naslov posle 1500 izvođenja.
+
+### Frekvencija svuda, oblik nosača određuje rezultat
+
+*Srećko:* frekvencija nije dovoljna sama, ali je **postojana svuda, u različitim domenima**: postojanje frekvencije je pravilo koje se primenjuje na nečemu, a **oblik nosača daje različit rezultat za domen**, uz istu frekvenciju.
+- Fizika (E = h·f, spektri), muzika, biologija (srce, cirkadijalni ritam), teorija brojeva (nule zete; Dirihleovi karakteri su frekvencije aritmetike). Razlog je matematički: Furijeova analiza radi na svakoj strukturi sa pravilom sabiranja ili množenja (grupi), pa frekvencije tamo postoje same.
+- Talas je više od frekvencije: amplituda, faza i spektar (kod zete je prolaz kroz nulu bio skok faze za π).
+- **Kladnijeve figure** (1787): ista frekvencija na ploči drugog oblika crta drugu šaru u pesku; ista nota na žici, flauti i zvonu ima drugu boju. Obrnuto, „može li se čuti oblik bubnja“ (Kac 1966): delimično, ali 1992. su nađena dva različita bubnja istog zvuka (Gordon, Veb, Volpert).
+- **Teremin** (Termen, 1920): svira se bez dodira; ruka je nosač koji oblikuje polje, a čuje se samo razlika dva nečujna oscilatora, spoj, a ne sastojci.
+
+## 10. Haos, nosač pravila i idempotentnost
+
+### Haos je neiznađeno pravilo
+
+*Srećko:* haos nije odsustvo šablona, nego ono što **nije istraženo, neshvaćeno**: deo vocabularyja, pravilo koje je ignorisano ili neiznađeno. To je bliže matematici nego svakodnevnoj reči: deterministički haos (Lorenc, 1963) je potpuno određen, ima šablon (čudni atraktor), a nepredvidiv je; decimale π su zakucane pravilom, a izgledaju kao šum. *Dopuna:* pravilo može biti i potpuno poznato, a predviđanje ipak nemoguće, jer greška u početnom stanju raste eksponencijalno (Ljapunovljev eksponent): za sve dalje predviđanje treba sve više cifara, više nego što staje u kutiju. Haos je tada **granica kapaciteta**, a ne neznanje pravila.
+
+*Srećko o magiji haosa (okvir koji prenosi, Claude ga ne poznaje dovoljno da bi tvrdio):* princip je vraćanje konstrukcije koncepta nazad u elemente, bez štete po ono na čemu je stajala. Hipoteze tada mogu da stoje i u haosu i da rade isto kao u organizovanom prostoru: mogu da žive samo kao pravilo, ali i da nestanu kao pravilo, jer se raščlanjuju na elemente. Matematički par: `#print axioms` u Lean-u rastavlja svaku teoremu na tri osnovna aksioma i korake, a elementi ostaju netaknuti.
+
+### Da li pravilo može da nestane, i šta ga drži
+
+*Srećkova hipoteza:* ako se proizvod rastvori i izdvoje se svi elementi koji on jeste, proizvod više ne postoji; zato **mora da postoji nosač pravila da bi pravilo opstalo**. Fizički oslonac: informacija je fizička (Landauer), nema bita bez nosača. *Ograde:* (1) „kao da nikad nije postojao“ je prejako: rastavljanje rasipa tragove u okolinu (unitarnost), proizvod nestaje, a trag ostaje rasut; (2) to je napetost sa principom „pravilo postoji beskonačno“, koja se razrešava ako se razdvoje pravilo kao **mogućnost** (bez težine) i pravilo kao **postojanje** (traži nosač). Istorijski primeri pravila koja su nestala iz svih nosača pa ponovo nađena: Arhimedov metod (palimpsest, 1906), rimski beton.
+
+*Srećkovo dalje pitanje:* ne šta pravilo radi nosaču, nego **šta drži samo pravilo**: ili je pravilo samo sebi nosač, ili postoji nosač koji ga drži. Tri klasična odgovora: samoreferenca (kvajn, fiksna tačka, Gedelova rečenica, DNK; ali svaki poznati primer radi na nečemu), nosač izvan pravila (Platon, Avgustin i Logos, Tegmark) i nominalizam (pravilo nije stvar). Nijedan eksperiment ih ne razlikuje, pa je izbor **aksiom okvira** (u ovom repou: Logos na nuli, odeljak 5, i invarijanta „sistem je sam sebi granica“).
+
+### Idempotentnost: osnovni element
+
+*Srećko:* ako je pravilo samo sebi referenca, onda je **osnovni element**. Tačno za čistu samoreferencu: ono što, primenjeno na sebe, daje sebe, e ∘ e = e (**idempotentnost**): 0 + 0 = 0, 1 · 1 = 1. To su neutralni elementi (zato je i 0! = 1: prazan proizvod je neutralni element množenja). Složena samoreferenca (kvajn, Gedelova rečenica) nije element, jer se rastavlja. U IT-u: GET, PUT i DELETE su idempotentni (POST nije), dobra Ansible/Terraform skripta je idempotentna. *Srećko:* „sad sam shvatio šta je“.
+
+Posledica za kutiju (teorema iz [tezina-broja](https://github.com/sreckojovancevic/tezina-broja), „Haos u kutiji“): pravi, beskonačno neponovljiv haos ne može postojati u konačnoj kutiji; ono što tamo izgleda kao haos je veoma dug ciklus ili slučaj koji se ponavlja bez reda.
+
 ## Autori
 
-- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost, opruga kao pravilo u metalu i simetrija nacrta i forme).
-- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka, dva sloja pravila kod opruge), tekst ovog README-a.
+- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost, opruga kao pravilo u metalu i simetrija nacrta i forme, reč sa planom i provokacija, binarni prevod reči, frekvencija postojana svuda i oblik nosača, haos kao neiznađeno pravilo, princip magije haosa, nosač pravila, pravilo samo sebi referenca kao osnovni element).
+- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka, dva sloja pravila kod opruge, Lenglends i Vejl, binarni sinonimi i akord, Aresibo, Kladni i teremin, Ljapunov, idempotentnost), tekst ovog README-a i `primeri/binarni_sinonimi.py`.
 - **Microsoft Copilot**: opruga kao kontraprimer i primedba da Hukov zakon važi i na polici (razgovor sa Srećkom, 27. dec 2026).
 
 ## Licenca
