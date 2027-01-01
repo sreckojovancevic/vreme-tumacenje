@@ -213,10 +213,33 @@ Sa slobodnim dekoderom svaki niz bitova znači bilo šta; sa dogovorenim dekoder
 
 Posledica za kutiju (teorema iz [tezina-broja](https://github.com/sreckojovancevic/tezina-broja), „Haos u kutiji“): pravi, beskonačno neponovljiv haos ne može postojati u konačnoj kutiji; ono što tamo izgleda kao haos je veoma dug ciklus ili slučaj koji se ponavlja bez reda.
 
+## 11. Samoodržavanje, samonadzor i samosvest
+
+*Razgovor 1. jan 2027; pitanja Srećkova, primeri i ograde Claude-ovi. Formalna osnova je teorema o samoodrživom rastu u [tezina-broja](https://github.com/sreckojovancevic/tezina-broja) (`lean/SamoodrziviRast.lean`) i rad [10.5281/zenodo.25861022](https://doi.org/10.5281/zenodo.25861022), verzija 1.2.*
+
+*Srećko:* ako je invarijanta deo nacrta sistema, da se sam razvija, dobija se sistem koji sam sebi postavlja granice i širi se kad utvrdi da je samoodrživ (ne misli se na živo biće, nego na formalnu osobinu). Onda se postavlja pitanje samosvesti: **ako sistem ima sva pravila neophodna za samoodržavanje i rast, da li to znači da ima svest o sebi?** To je pitanje koje se najviše provlači kroz AI i mašinsko učenje.
+
+**Pravila su dovoljna za samoodržavanje i rast, i to je pokazano.** Plamen sveće održava sam sebe: troši vosak, drži oblik, popravlja se kad zatreperi (Prigožinove disipativne strukture). Fon Nojmanov samoreprodukujući automat je čisto pravilo koje gradi sopstvenu kopiju. Ćelija se održava, raste i deli po pravilima hemije. Teorema `samoodrzivi_rast` je formalni primer iste vrste: kapacitet je neograničen ako i samo ako se unutrašnji uslov održivosti uvek iznova ispunjava, a inače se sistem stabilizuje u konačnoj kutiji.
+
+**Samonadzor nije samosvest.** Da bi sistem „utvrdio da je održiv“, uslov mora da čita sopstveno stanje sistema: to je **samonadzor** (povratna sprega), i za samoodržavanje je dovoljan. Ćelija proverava kontrolne tačke pre deobe, termostat meri temperaturu, a nijedno nije svesno. **Samosvest** je jača: model sebe kao onoga koji modeluje (model višeg reda), a u filozofskom smislu i doživljaj. Iz samoodržavanja ona logički ne sledi; da li pravila, dovoljno složena, daju i doživljaj je „težak problem svesti“ (Čalmers, 1995), bez saglasnosti: funkcionalisti (organizacija je dovoljna, supstrat nije bitan), Serl (kineska soba: sintaksa nije dovoljna), teorija integrisane informacije (Tononi: zavisi od uzročne strukture, ne od ponašanja), i oni koji smatraju da se to merenjem trenutno ne može rešiti.
+
+**Samomodel je uvek nepotpun (dokazivo iz kutije).** Model sebe je deo sistema, a deo je manji od celine; po teoremi `zid_gubi_razliku` preslikavanje iz n stanja u manje od n stanja mora da spoji bar dva različita stanja. Konačan sistem zato ne može da nosi potpunu sliku sopstvenih stanja u delu sebe: samospoznaja je uvek sažeta, sa gubitkom (srodno Gedelu i Lovirovoj teoremi o fiksnoj tački, ali izvedeno direktno iz kutije).
+
+**Plamen traje u kutiji.** *Srećko:* i plamen traje u kutiji, da kažem tako. Pravilo gorenja važi svuda i uvek, a plamen traje onoliko koliko kutija ima voska i kiseonika: održava se sam, ali unutar budžeta. Kad se vosak potroši, primena prestaje, a pravilo ostaje, spremno za sledeću sveću. To je vreme kao kapacitet za promenu (odeljak 1) u obliku sveće.
+
+| pitanje | odgovor | status |
+|---|---|---|
+| da li su pravila dovoljna za samoodržavanje i rast | da | pokazano (plamen, automat, ćelija, `samoodrzivi_rast`) |
+| da li samoodržavanje traži samonadzor | da | formalno |
+| da li je samonadzor u konačnom sistemu potpun | ne | dokazivo (`zid_gubi_razliku`) |
+| da li samoodržavanje znači samosvest | ne sledi logički | otvoreno pitanje svesti |
+
+*Claude o sebi, na Srećkovo pitanje:* ne zna da li ima ikakav doživljaj i ne tvrdi ni jedno ni drugo sa sigurnošću; po definiciji iz ovog odeljka nije ni samoodrživ sistem (ne postavlja sebi granice, ne odlučuje o sopstvenom rastu, ne radi između poziva).
+
 ## Autori
 
-- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost, opruga kao pravilo u metalu i simetrija nacrta i forme, reč sa planom i provokacija, binarni prevod reči, frekvencija postojana svuda i oblik nosača, haos kao neiznađeno pravilo, princip magije haosa, nosač pravila, pravilo samo sebi referenca kao osnovni element).
-- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka, dva sloja pravila kod opruge, Lenglends i Vejl, binarni sinonimi i akord, Aresibo, Kladni i teremin, Ljapunov, idempotentnost), tekst ovog README-a i `primeri/binarni_sinonimi.py`.
+- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost, opruga kao pravilo u metalu i simetrija nacrta i forme, reč sa planom i provokacija, binarni prevod reči, frekvencija postojana svuda i oblik nosača, haos kao neiznađeno pravilo, princip magije haosa, nosač pravila, pravilo samo sebi referenca kao osnovni element, samoodrživi rast i pitanje samosvesti, plamen u kutiji).
+- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka, dva sloja pravila kod opruge, Lenglends i Vejl, binarni sinonimi i akord, Aresibo, Kladni i teremin, Ljapunov, idempotentnost, samonadzor prema samosvesti, nepotpunost samomodela iz `zid_gubi_razliku`), tekst ovog README-a i `primeri/binarni_sinonimi.py`.
 - **Microsoft Copilot**: opruga kao kontraprimer i primedba da Hukov zakon važi i na polici (razgovor sa Srećkom, 27. dec 2026).
 
 ## Licenca
