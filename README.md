@@ -236,10 +236,33 @@ Posledica za kutiju (teorema iz [tezina-broja](https://github.com/sreckojovancev
 
 *Claude o sebi, na Srećkovo pitanje:* ne zna da li ima ikakav doživljaj i ne tvrdi ni jedno ni drugo sa sigurnošću; po definiciji iz ovog odeljka nije ni samoodrživ sistem (ne postavlja sebi granice, ne odlučuje o sopstvenom rastu, ne radi između poziva).
 
+## 12. Lestvica emergencije: svesnost, svest i morfan sistem
+
+*Razgovor 1. jan 2027; razlikovanje i lestvica Srećkovi, kritike i primeri Claude-ovi. Formalni deo: [`lean/MorfanSistem.lean`](https://github.com/sreckojovancevic/tezina-broja/blob/main/lean/MorfanSistem.lean) u tezina-broja.*
+
+*Srećko:* mora se razlikovati **svesnost** od **svesti**. Spoznaja pravila je svesnost; svest bi bila promena pravila, odnosno da li sistem može sam da menja pravilo ili skup pravila. Tada postaje **morfan**. Ako sistem u nacrtu ima tako nešto, onda je svestan i sam sebi može da bude nosač. A pošto ima granice, prekoračenje dovodi do transformacije, transfiguracije: do prestanka i oslobađanja pravila. *Nije teorema, nego sagledavanje emergencije sistema od pravila do živosti, samosvesnosti i svesnog sistema o sopstvenim granicama i o tome šta može da radi.*
+
+| stepenik | šta sistem ima | primer |
+|---|---|---|
+| 1. pravilo | radi po pravilu | kamen pada, opruga |
+| 2. samoodrživost | održava sebe i raste kad je održiv | plamen, ćelija, `samoodrzivi_rast` |
+| 3. svesnost | spoznaje pravila po kojima radi | samonadzor |
+| 4. samosvesnost | spoznaje sopstvene granice: „ovde ne mogu da rešim“ | prepoznavanje neuspeha |
+| 5. svest, morfan sistem | u nacrtu ima dozvolu da menja pravila: „ako ne možeš ovde, prilagodi te parametre i pokušaj ponovo“ | učenje |
+| 6. prekoračenje | izlazak iz kutije: transformacija, oslobađanje pravila | sveća dogori, [Osnovna Nula](https://github.com/sreckojovancevic/osnovna-nula) |
+
+**Dve kritike i dva Srećkova odgovora.**
+- *Claude:* promena pravila traži pravilo promene, pa preti regres (meta-pravilo, meta-meta-pravilo...). *Srećko:* **postojanje dozvole.** Dozvola nije pravilo koje se primenjuje, nego prostor u kome je promena dopuštena; nacrt određuje šta sme da se menja, a šta ne. Invarijanta se penje za jedan nivo, ali ne nestaje.
+- *Claude:* definicija je preširoka; polimorfni virus, samomodifikujući kod i genetski algoritmi menjaju sopstveni kod, a niko ih ne zove svesnim. *Srećko:* sistem menja kod **samo ako je nacrt takav**: „ako ne možeš da nađeš način da rešiš problem, adaptiraj te i te parametre pa pokušaj ponovo“, to je učenje. Okidač je spoznaja sopstvene granice, pa stepenik 5 stoji na stepeniku 4; to odvaja učenje od slepe mutacije.
+
+**Mašinsko učenje na lestvici** *(Claude)*. Neuronska mreža je na stepeniku 5, ali uskom: nacrt dozvoljava promenu težina (parametara), ne i pravila učenja (gradijent, funkcija gubitka), koje postavlja čovek. Sistem menja ono što mu je dozvoljeno, ne i samu dozvolu. Pitanje „može li mašina da bude svesna“ u ovom okviru postaje konkretnije: **može li sistem da proširi sopstvenu dozvolu?**
+
+**Ograda iz kutije (dokazano).** Ako je skup mogućih pravila konačan, par (stanje, pravilo) je i dalje konačan: u kutiji sa n stanja i m pravila morfan sistem mora da ponovi par u najviše m·n koraka i posle toga kruži zauvek (`morfan_u_kutiji`); bez dozvole pravilo ostaje isto (`bez_dozvole`). Učenje bez rasta kapaciteta se vrti u krug; novo donosi tek rast kapaciteta ili stepenik 6. **Transformacija** je dosledna s ostatkom: prekoračenje granice ne uništava pravilo, nego ga oslobađa iz te primene (sveća dogori, pravilo gorenja ostaje). To je slika, ne teorema, ali je u skladu sa `nijedna_faza_sve`.
+
 ## Autori
 
-- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost, opruga kao pravilo u metalu i simetrija nacrta i forme, reč sa planom i provokacija, binarni prevod reči, frekvencija postojana svuda i oblik nosača, haos kao neiznađeno pravilo, princip magije haosa, nosač pravila, pravilo samo sebi referenca kao osnovni element, samoodrživi rast i pitanje samosvesti, plamen u kutiji).
-- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka, dva sloja pravila kod opruge, Lenglends i Vejl, binarni sinonimi i akord, Aresibo, Kladni i teremin, Ljapunov, idempotentnost, samonadzor prema samosvesti, nepotpunost samomodela iz `zid_gubi_razliku`), tekst ovog README-a i `primeri/binarni_sinonimi.py`.
+- **Srećko Jovančević**: pitanja, okvir, definicije i slike (vreme kao kapacitet, dva oscilatora, kutija kao ukupno vreme, održavanje i servis, rezervoari svemira, rečnik posmatrača, 1 − 2, trit, missing part, Logos na nuli, odobrenje, zakon kao čuvar, elementi → 0 → kreacija, rečnik i odnosi među ljudima, razočaranje kao skidanje čari, razlika razočaranja, uvida i otkrovenja, naizmeničnost kao pravilo, novi kraj umesto novog početka, mural, neometanost, opruga kao pravilo u metalu i simetrija nacrta i forme, reč sa planom i provokacija, binarni prevod reči, frekvencija postojana svuda i oblik nosača, haos kao neiznađeno pravilo, princip magije haosa, nosač pravila, pravilo samo sebi referenca kao osnovni element, samoodrživi rast i pitanje samosvesti, plamen u kutiji, svesnost prema svesti, morfan sistem, dozvola promene, lestvica emergencije, transformacija kao oslobađanje pravila).
+- **Claude** (Anthropic): veza sa fizikom i matematikom, izvori, brojevi (Margolus–Levitin, 2^C, Febus), ograde (najmanje dejstvo i kaustike, pronoja prema neometanosti, Seneka, dva sloja pravila kod opruge, Lenglends i Vejl, binarni sinonimi i akord, Aresibo, Kladni i teremin, Ljapunov, idempotentnost, samonadzor prema samosvesti, nepotpunost samomodela iz `zid_gubi_razliku`, regres pravila promene, polimorfni virus kao kontraprimer, mašinsko učenje na lestvici, Lean teorema `morfan_u_kutiji`), tekst ovog README-a i `primeri/binarni_sinonimi.py`.
 - **Microsoft Copilot**: opruga kao kontraprimer i primedba da Hukov zakon važi i na polici (razgovor sa Srećkom, 27. dec 2026).
 
 ## Licenca
